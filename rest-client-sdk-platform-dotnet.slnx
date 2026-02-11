@@ -1,0 +1,18 @@
+<Solution>
+  <Folder Name="/examples/">
+    <Project Path="examples/SampleApi/SampleApi.csproj" />
+    <Project Path="examples/SampleConsumerApp/SampleConsumerApp.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/Platform.Client.Abstractions/Platform.Client.Abstractions.csproj" />
+    <Project Path="src/Platform.Client.Auth/Platform.Client.Auth.csproj" />
+    <Project Path="src/Platform.Client.Core/Platform.Client.Core.csproj" />
+    <Project Path="src/Platform.Client.Http/Platform.Client.Http.csproj" />
+    <Project Path="src/Platform.Client.Policies/Platform.Client.Policies.csproj" />
+    <Project Path="src/Platform.Client.Telemetry/Platform.Client.Telemetry.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Platform.Client.Core.Tests/Platform.Client.Core.Tests.csproj" />
+    <Project Path="tests/Platform.Client.Policies.Tests/Platform.Client.Policies.Tests.csproj" />
+  </Folder>
+</Solution>
